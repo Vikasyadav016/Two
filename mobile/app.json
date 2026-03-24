@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Farmer Decision Intelligence System",
+    "slug": "fdis-mobile",
+    "version": "1.0.0",
+    "sdkVersion": "54.0.0",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "entryPoint": "node_modules/expo/AppEntry.js",
+    "android": {
+      "package": "com.anonymous.fdismobile"
+    }
+  }
+}
